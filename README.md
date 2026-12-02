@@ -83,12 +83,15 @@ streamlit run app.py
 
 - **Repositorio GitHub:** https://github.com/rommelmarquez76-creator/analizador-sentimientos
 - **Dataset Kaggle:** https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
-- **Notebook Google Colab:** [PEGAR AQUÍ EL ENLACE DEL NOTEBOOK]
-- **Aplicación Streamlit:** [PEGAR AQUÍ EL ENLACE CUANDO SE PUBLIQUE]
+- **Notebook Google Colab:** https://colab.research.google.com/drive/1xGSDjbnAKtpmpFKCellAwC3xls3tvZZl?usp=sharing
+- **Aplicación Streamlit:** https://rommelmarquez76-creator-analizador-sentimientos-app-qhmoiy.streamlit.app/
 
 ## Evidencias
-### Evaluación del modelo en Google Colab
+### La evaluación del modelo en Google Colab
 ### Aplicación funcionando en Streamlit
+<img width="766" height="862" alt="image" src="https://github.com/user-attachments/assets/6d39182c-7575-4658-a496-cfc59026e5ed" />
+<img width="767" height="862" alt="image" src="https://github.com/user-attachments/assets/ef788c29-419e-49d0-96cd-fc00cb5d512d" />
+<img width="756" height="862" alt="image" src="https://github.com/user-attachments/assets/d99d2377-0d49-4867-877c-a62e5a98da39" />
 ## Conclusión
 
 Se desarrolló un modelo de aprendizaje automático capaz de clasificar comentarios en sentimientos positivos, negativos y neutrales. Se realizó el procesamiento de los datos, entrenamiento, evaluación y exportación del modelo para su integración en una aplicación web desarrollada con Streamlit.
