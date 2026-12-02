@@ -92,6 +92,29 @@ streamlit run app.py
 <img width="766" height="862" alt="image" src="https://github.com/user-attachments/assets/6d39182c-7575-4658-a496-cfc59026e5ed" />
 <img width="767" height="862" alt="image" src="https://github.com/user-attachments/assets/ef788c29-419e-49d0-96cd-fc00cb5d512d" />
 <img width="756" height="862" alt="image" src="https://github.com/user-attachments/assets/d99d2377-0d49-4867-877c-a62e5a98da39" />
+## Resultados de la evaluación del modelo
+
+El modelo fue evaluado utilizando 3,000 comentarios de prueba.
+
+### Métricas obtenidas
+
+- Accuracy: 71.47 %.
+
+| Sentimiento | Precision | Recall | F1-score |
+|---|---:|---:|---:|
+| Negativo | 0.72 | 0.69 | 0.71 |
+| Neutral | 0.63 | 0.65 | 0.64 |
+| Positivo | 0.79 | 0.81 | 0.80 |
+
+### Análisis de resultados
+
+El modelo obtuvo una exactitud general del 71.47 %. La categoría positiva presentó el mejor desempeño, con un F1-score de 0.80, mientras que la categoría neutral obtuvo el menor desempeño, con un F1-score de 0.64.
+
+La matriz de confusión permitió identificar dificultades para distinguir algunos comentarios negativos y neutrales.
+
+### Conclusión de la evaluación
+
+El modelo logró clasificar correctamente una parte importante de los comentarios de prueba. Sin embargo, se identificaron oportunidades de mejora, especialmente en la clasificación de sentimientos neutrales. Se recomienda mejorar los datos de entrenamiento y experimentar con otros parámetros para aumentar su rendimiento.
 ## Conclusión
 ### Análisis de las pruebas de funcionamiento
 
