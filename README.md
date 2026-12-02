@@ -93,5 +93,14 @@ streamlit run app.py
 <img width="767" height="862" alt="image" src="https://github.com/user-attachments/assets/ef788c29-419e-49d0-96cd-fc00cb5d512d" />
 <img width="756" height="862" alt="image" src="https://github.com/user-attachments/assets/d99d2377-0d49-4867-877c-a62e5a98da39" />
 ## Conclusión
+### Análisis de las pruebas de funcionamiento
 
-Se desarrolló un modelo de aprendizaje automático capaz de clasificar comentarios en sentimientos positivos, negativos y neutrales. Se realizó el procesamiento de los datos, entrenamiento, evaluación y exportación del modelo para su integración en una aplicación web desarrollada con Streamlit.
+Se realizaron tres pruebas utilizando comentarios en inglés para comprobar el funcionamiento del analizador de sentimientos.
+
+- **Prueba positiva:** el comentario obtuvo una clasificación positiva con una confianza del 95.95%.
+- **Prueba negativa:** el comentario obtuvo una clasificación negativa con una confianza del 91.28%.
+- **Prueba neutral:** el comentario fue clasificado incorrectamente como negativo, con una confianza del 60.06%.
+
+Los resultados demuestran que el modelo reconoce correctamente los comentarios positivos y negativos de las pruebas realizadas. Sin embargo, presenta dificultades para identificar algunos comentarios neutrales.
+
+Como mejora futura, se recomienda ampliar y mejorar los datos de entrenamiento de la categoría neutral para aumentar la capacidad de clasificación del modelo.
