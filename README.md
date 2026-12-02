@@ -92,6 +92,7 @@ streamlit run app.py
 <img width="766" height="862" alt="image" src="https://github.com/user-attachments/assets/6d39182c-7575-4658-a496-cfc59026e5ed" />
 <img width="767" height="862" alt="image" src="https://github.com/user-attachments/assets/ef788c29-419e-49d0-96cd-fc00cb5d512d" />
 <img width="756" height="862" alt="image" src="https://github.com/user-attachments/assets/d99d2377-0d49-4867-877c-a62e5a98da39" />
+
 ## Resultados de la evaluación del modelo
 
 El modelo fue evaluado utilizando 3,000 comentarios de prueba.
