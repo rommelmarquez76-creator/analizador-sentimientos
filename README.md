@@ -1,2 +1,94 @@
-# analizador-sentimientos
-Servicio Web de Análisis de Sentimientos NLP
+# Analizador de Sentimientos NLP
+
+## Información del proyecto
+
+- **Estudiante:** Romel Donaldo Barahona Márquez
+- **Asignatura:** Computación en la Nube
+- **Docente:** Ing. Asalia Zavala
+- **Proyecto:** Servicio Web de Análisis de Sentimientos (NLP)
+
+## Descripción
+
+Este proyecto consiste en desarrollar un servicio web de Procesamiento de Lenguaje Natural (NLP) capaz de analizar comentarios y reseñas de usuarios para clasificarlos automáticamente en tres categorías:
+
+- **Positivo:** comentarios que expresan satisfacción.
+- **Negativo:** comentarios que expresan insatisfacción.
+- **Neutral:** comentarios que no expresan una opinión claramente positiva o negativa.
+
+El modelo fue entrenado utilizando Python y Scikit-Learn en Google Colab, mediante las técnicas TF-IDF y Regresión Logística.
+
+## Tecnologías utilizadas
+
+- Python
+- Google Colab
+- Kaggle
+- Pandas
+- Scikit-Learn
+- Joblib
+- Streamlit
+- GitHub
+
+## Base de datos
+
+Se utilizó el conjunto de datos Amazon Fine Food Reviews, disponible en Kaggle.
+
+[Descargar dataset de Amazon Fine Food Reviews](https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews)
+
+Las calificaciones fueron convertidas en tres categorías:
+
+| Calificación | Sentimiento |
+|---|---|
+| 1 y 2 estrellas | Negativo |
+| 3 estrellas | Neutral |
+| 4 y 5 estrellas | Positivo |
+
+Se trabajó con una muestra balanceada de 15,000 comentarios.
+
+## Entrenamiento del modelo
+
+El conjunto de datos se dividió de la siguiente manera:
+
+- 80 % para entrenamiento (12,000 registros).
+- 20 % para pruebas (3,000 registros).
+
+Se utilizó un Pipeline de Scikit-Learn compuesto por TfidfVectorizer y LogisticRegression.
+
+## Estructura del proyecto
+
+```text
+analizador-sentimientos/
+│
+├── app.py
+├── requirements.txt
+├── modelo_sentimientos.joblib
+├── entrenamiento.ipynb
+└── README.md
+```
+
+## Instalación y ejecución local
+
+1. Clonar el repositorio:
+git clone https://github.com/rommelmarquez76-creator/analizador-sentimientos.git
+
+2. Entrar a la carpeta:
+cd analizador-sentimientos
+
+3. Instalar las dependencias:
+pip install -r requirements.txt
+
+4. Ejecutar la aplicación:
+streamlit run app.py
+
+## Enlaces del proyecto
+
+- **Repositorio GitHub:** https://github.com/rommelmarquez76-creator/analizador-sentimientos
+- **Dataset Kaggle:** https://www.kaggle.com/datasets/snap/amazon-fine-food-reviews
+- **Notebook Google Colab:** [PEGAR AQUÍ EL ENLACE DEL NOTEBOOK]
+- **Aplicación Streamlit:** [PEGAR AQUÍ EL ENLACE CUANDO SE PUBLIQUE]
+
+## Evidencias
+### Evaluación del modelo en Google Colab
+### Aplicación funcionando en Streamlit
+## Conclusión
+
+Se desarrolló un modelo de aprendizaje automático capaz de clasificar comentarios en sentimientos positivos, negativos y neutrales. Se realizó el procesamiento de los datos, entrenamiento, evaluación y exportación del modelo para su integración en una aplicación web desarrollada con Streamlit.
